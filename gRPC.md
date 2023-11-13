@@ -5,7 +5,7 @@
 you can use this API for communication between Cheetah and your application.
 
 ## Installation
-You can Install Cheetah gRPC via 
+You can Install Cheetah gRPC via:
 
 > `docker pull ghcr.io/aminsharifi/cheetah.grpc:latest`
 
