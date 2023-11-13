@@ -9,7 +9,7 @@ You can Install Cheetah gRPC via:
 
 > `docker pull ghcr.io/aminsharifi/cheetah.grpc:latest`
 
-or via the links provided below:
+or by the links provided below:
 
 https://github.com/aminsharifi/Cheetah/pkgs/container/cheetah.grpc
 
