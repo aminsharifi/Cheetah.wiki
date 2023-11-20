@@ -16,7 +16,7 @@
 | Response Message Class Name | DetailOutput_Requests |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
 | Response Message            | {repeated DetailOutput_Request DetailOutput_Request = 1;GRPC_BaseClass OutputState = 2;} |
 
-* Grpc Custom Services:
+* Grpc Custom Messages:
 
 | Message Name   | Message Implementation |
 | ---            | ---                    |
