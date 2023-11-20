@@ -2,13 +2,14 @@
 
 | Title               | Value           |
 | ---                 |      ---        |
-| Broker Name         | GetAllByName    |
+| Broker Name         | gRPC proto3     |
 | Brocker Server Name | localhost:5000  |
 
 * Grpc Messages
 
 | Title | Value                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 | --- | --- |
+| Service Name  | GetAllByName |
 | Request Message Class Name  | TableInfo |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
 | Request Message             | {string id = 1;string reference_custom_index_id = 2;} |
 | Response Message Class Name | TableInfo |
