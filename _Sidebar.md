@@ -1,5 +1,4 @@
 # Overview
-### [Quick start](Quick-start)	 
 
  [Home](Home)
 
@@ -8,6 +7,6 @@
 
 # gRPC
 
- [gRPC] (gRPC)	
+ [gRPC](gRPC)
 
  [Create Request](CreateRequest)
