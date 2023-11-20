@@ -3,7 +3,8 @@
 | Title               | Value           |
 | ---                 | ---             |
 | Broker Name         | gRPC proto3     |
-| Brocker Server Name | localhost:5000  |
+| Broker Server Name  | localhost: 5000 |
+| Project Version     | 1.0.15          |
 | Service Name        | CreateRequest   |
 
 * Grpc Messages
