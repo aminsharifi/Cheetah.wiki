@@ -11,6 +11,9 @@ You can Install Cheetah gRPC via:
 or by the links provided below:
 https://github.com/aminsharifi/Cheetah/pkgs/container/cheetah.blazor.server
 
+## Invoke
+You can invoke Cheetah gRPC via:
+> `localhost:5000`
 
 
 ## Program.cs
