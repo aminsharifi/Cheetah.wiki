@@ -1,9 +1,9 @@
 *   # Home:
-    *   ### [Home](Home)
+    *   ## [Home](Home)
 *   # Web:
-    *   ### [Blazor Server](Blazor-Server)
+    *   ## [Blazor Server](Blazor-Server)
 *   # gRPC:
-    *    ## [gRPC](gRPC)
+    *   ## [gRPC](gRPC)
     *   ## Services:
         *   ### [Create Request](CreateRequest)
         *   ### [Perform Request](PerformRequest)
