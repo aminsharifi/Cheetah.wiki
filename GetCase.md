@@ -4,7 +4,7 @@
 | Title               | Value                 |
 | ------------------- | --------------------- |
 | Broker Name         | grpc framework        |
-| Brocker Server Name | 192.168.242.121:32050 |
+| Brocker Server Name | localhost:5000        |
 
 * Grpc Messages
 
