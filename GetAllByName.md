@@ -1,4 +1,3 @@
-  rpc GetAllByName (TableInfo) returns (TableInfo);
 * rpc General Info
 
 | Title               | Value           |
