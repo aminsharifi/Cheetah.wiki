@@ -1,4 +1,3 @@
- rpc CreateRequest (Create_Input_Request) returns (Brief_Request);
 * rpc General Info
 
 | Title               | Value           |
