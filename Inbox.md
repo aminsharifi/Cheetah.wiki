@@ -16,7 +16,7 @@
 | Response Message Class Name | OutputCartable |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
 | Response Message            | {google.protobuf.Int64Value PageNumber = 1;google.protobuf.Int64Value PageSize  = 2;google.protobuf.Int64Value TotalItems  = 3;GRPC_BaseClass Assignee = 4;GRPC_BaseClass CaseState = 5;GRPC_BaseClass Process = 6;repeated RecordCartable RecordCartables = 7;GRPC_BaseClass OutputState = 8;} |
 
-* Grpc Custom Services:
+* Grpc Custom Messages:
 
 | Message Name   | Message Implementation |
 | ---            | ---                    |
