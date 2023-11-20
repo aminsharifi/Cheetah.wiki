@@ -5,7 +5,7 @@
 | Broker Name         | gRPC proto3     |
 | Broker Server Name  | localhost: 5000 |
 | Project Version     | 1.0.15          |
-| Service Name        | CreateRequest   |
+| Service Name        | GetAllByName    |
 
 * Grpc Messages
 
