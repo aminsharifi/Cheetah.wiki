@@ -16,7 +16,7 @@
 | Response Message Class Name | TableInfo |
 | Response Message            | {GRPC_BaseClass TableInput = 1;repeated GRPC_BaseClass TableOutput = 2;GRPC_BaseClass OutputState = 3;} |
 
-* Grpc Custom Services:
+* Grpc Custom Messages:
 
 | Message Name   | Message Implementation |
 | ---            | ---                    |
