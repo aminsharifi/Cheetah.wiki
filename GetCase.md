@@ -1,0 +1,1 @@
+  rpc GetCase (Brief_Request) returns (DetailOutput_Requests);
