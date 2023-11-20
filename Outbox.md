@@ -1,0 +1,1 @@
+ rpc Outbox (InputCartable) returns (OutputCartable);
