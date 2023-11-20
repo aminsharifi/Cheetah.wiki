@@ -3,7 +3,7 @@
 
 | Title               | Value           |
 | ---                 |      ---        |
-| Broker Name         | CreateRequest   |
+| Broker Name         | GetCase         |
 | Brocker Server Name | localhost:5000  |
 
 * Grpc Messages
