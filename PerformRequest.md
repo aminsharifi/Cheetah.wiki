@@ -4,7 +4,7 @@ rpc PerformRequest (Perform_Input_Request) returns (Brief_Request);
 
 | Title               | Value           |
 | ---                 |      ---        |
-| Broker Name         | CreateRequest   |
+| Broker Name         | PerformRequest  |
 | Brocker Server Name | localhost:5000  |
 
 * Grpc Messages
