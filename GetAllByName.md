@@ -1,0 +1,1 @@
+  rpc GetAllByName (TableInfo) returns (TableInfo);
