@@ -8,6 +8,6 @@
         *   [Create Request](CreateRequest)
         *   [Perform Request](PerformRequest)
         *   [Get Case](GetCase)
-        *   [Inbox](CreateRequest)
+        *   [Inbox](Inbox)
         *   [Outbox](Outbox)
         *   [Get All By Name](GetAllByName)
