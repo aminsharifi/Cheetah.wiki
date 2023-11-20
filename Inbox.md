@@ -2,13 +2,14 @@
 
 | Title               | Value           |
 | ---                 |      ---        |
-| Broker Name         | Inbox           |
+| Broker Name         | gRPC proto3 |
 | Brocker Server Name | localhost:5000  |
 
 * Grpc Messages
 
 | Title | Value                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 | --- | --- |
+| Service Name  | Inbox |
 | Request Message Class Name  | InputCartable |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
 | Request Message             | {string id = 1;string reference_custom_index_id = 2;} |
 | Response Message Class Name | OutputCartable |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
