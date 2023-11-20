@@ -1,4 +1,3 @@
- rpc Outbox (InputCartable) returns (OutputCartable);
 * rpc General Info
 
 | Title               | Value           |
