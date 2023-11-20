@@ -2,14 +2,14 @@
 
 | Title               | Value           |
 | ---                 |      ---        |
-| Broker Name         | gRPC proto3 |
+| Broker Name         | gRPC proto3     |
 | Brocker Server Name | localhost:5000  |
+| Service Name        | Inbox           |
 
 * Grpc Messages
 
 | Title | Value                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 | --- | --- |
-| Service Name  | Inbox |
 | Request Message Class Name  | Inbox |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
 | Request Message             | {google.protobuf.Int64Value PageNumber = 1;google.protobuf.Int64Value PageSize  = 2;google.protobuf.Int64Value TotalItems  = 3;GRPC_BaseClass Assignee = 4;GRPC_BaseClass CaseState = 5;GRPC_BaseClass Process = 6;google.protobuf.Int64Value CaseId  = 7;google.protobuf.Int64Value WorkItemId  = 8;} |
 | Response Message Class Name | OutputCartable |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
