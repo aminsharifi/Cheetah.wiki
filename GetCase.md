@@ -1,4 +1,3 @@
-  rpc GetCase (Brief_Request) returns (DetailOutput_Requests);
 * rpc General Info
 
 | Title               | Value           |
