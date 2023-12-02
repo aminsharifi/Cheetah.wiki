@@ -20,7 +20,7 @@
 
 | Message Name            | Message Implementation |
 | ---                     | ---                    |
-| GRPC_BaseClass          | {google.protobuf.Int64Value Id = 1;google.protobuf.Int64Value ERPCode = 2;google.protobuf.StringValue Name = 3;google.protobuf.StringValue DisplayName = 4;google.protobuf.Timestamp CreateTimeRecord = 5; google.protobuf.Timestamp LastUpdatedRecord = 6;} |
+| GRPC_BaseClass          | {google.protobuf.Int64Value Id = 1;google.protobuf.Int64Value ERPCode = 2;google.protobuf.StringValue Name = 3;google.protobuf.StringValue DisplayName = 4;} |
 | Condition               | {GRPC_BaseClassWithName Tag = 1;GRPC_BaseClassWithName Operand = 2;google.protobuf.StringValue Value = 3;GRPC_BaseClassWithName User = 4;GRPC_BaseClassWithName Base =5;} |
 | GRPC_BaseClassWithName  | {google.protobuf.Int64Value Id = 1;google.protobuf.Int64Value ERPCode = 2;google.protobuf.StringValue Name = 3;google.protobuf.StringValue DisplayName = 4;} |
 
