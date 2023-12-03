@@ -12,9 +12,9 @@
 | Title | Value                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 | --- | --- |
 | Request Message Class Name  | GetAllByName_Input |
-| Request Message             | {GRPC_BaseClass TableInput = 1;repeated GRPC_BaseClass TableOutput = 2;GRPC_BaseClass OutputState = 3;} |
+| Request Message             | {GRPC_BaseClassWithName TableInput = 1;} |
 | Response Message Class Name | GetAllByName_Output |
-| Response Message            | {GRPC_BaseClass TableInput = 1;repeated GRPC_BaseClass TableOutput = 2;GRPC_BaseClass OutputState = 3;} |
+| Response Message            | {GRPC_BaseClassWithName TableInput = 1;repeated GRPC_BaseClassWithName TableOutput = 2;GRPC_BaseClassWithName OutputState = 3;} |
 
 * Grpc Custom Messages:
 
