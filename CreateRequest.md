@@ -27,28 +27,28 @@
 ## * gRPC Sample Input Message:
 
 ```javascript
-{    
-    "Case": {"ERPCode": {"value": -38}},
-    "Creator":
-    {       
-        "ERPCode":{"value": 1} //m.sharifi
-    },
-    "Requestor": 
-    {
-        "ERPCode":{"value": 1} //m.sharifi
-    },
-    "Process": 
-    {
-        "ERPCode":{"value": 2} //Admission
-    },
-    "Conditions":
-    [
-        {
-            "Tag": {"ERPCode":{"value": 302}, "Name":{"value": "SendRequest"}},
-            "Operand": {"ERPCode":{"value": 1}, "Name":{"value": "="}},
-            "Value":{"value": "1"}
-        }
-    ]
+{    
+    "Case": {"ERPCode": {"value": -47}},
+    "Creator":
+    {       
+        "ERPCode":{"value": 1} //m.sharifi
+    },
+    "Requestor": 
+    {
+        "ERPCode":{"value": 1} //m.sharifi
+    },
+    "Process": 
+    {
+        "ERPCode":{"value": 2} //Admission
+    },
+    "Conditions":
+    [
+        {
+            "Tag": {"ERPCode":{"value": 302}, "Name":{"value": "SendRequest"}},
+            "Operand": {"ERPCode":{"value": 1}, "Name":{"value": "="}},
+            "Value":{"value": "1"}
+        }
+    ]
 }
 ```
 
@@ -57,10 +57,21 @@
 {
     "Case": {
         "Id": {
-            "value": "50013"
+            "value": "60020"
         },
         "ERPCode": {
-            "value": "-38"
+            "value": "-47"
+        },
+        "SortIndex": {
+            "value": "0"
+        },
+        "CreateTimeRecord": {
+            "seconds": "1701618732",
+            "nanos": 3655700
+        },
+        "LastUpdatedRecord": {
+            "seconds": "1701618733",
+            "nanos": 356567700
         }
     },
     "OutputState": {
@@ -70,11 +81,14 @@
         "ERPCode": {
             "value": "0"
         },
+        "SortIndex": {
+            "value": "0"
+        },
         "Name": {
             "value": ""
         },
         "DisplayName": {
-            "value": "درخواست با شماره رهیگری 50013 با موفقیت در چیتا ثبت شد"
+            "value": "درخواست با شماره رهیگری 60020 با موفقیت در چیتا ثبت شد"
         }
     }
 }
