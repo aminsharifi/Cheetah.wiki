@@ -11,9 +11,9 @@
 
 | Title | Value                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 | --- | --- |
-| Request Message Class Name  | Create_Input_Request |
+| Request Message Class Name  | CreateRequest_Input |
 | Request Message             | {GRPC_BaseClass Case = 1;GRPC_BaseClassWithName Creator = 2;GRPC_BaseClassWithName Requestor = 3;GRPC_BaseClassWithName Process = 4;repeated Condition Conditions = 5;} |
-| Response Message Class Name | Create_Output_Request|
+| Response Message Class Name | CreateRequest_Output|
 | Response Message            | {GRPC_BaseClass Case = 1;GRPC_BaseClassWithName OutputState = 2;} |
 
 ## * gRPC Custom Messages:
